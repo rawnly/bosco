@@ -32,8 +32,9 @@ pub enum Command {
     #[clap(alias = "root")]
     GetRoot,
 
+    /// Generate shell hook, or create the project config with `config`
     Init {
-        shell: Option<Shell>,
+        target: Option<String>,
     },
 
     #[clap(alias = "a")]

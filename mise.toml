@@ -1,5 +1,6 @@
 [tools]
 goreleaser = "latest"
+mr-boxington = { version = "latest", workflow = "release.yml@refs/heads/main" }
 rust = { version = "latest", profile = "default" }
 
 [tasks.install]
